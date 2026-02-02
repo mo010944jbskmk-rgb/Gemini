@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مفاجأة أحمد لإيمي ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="music-toggle" id="musicBtn" onclick="toggleAudio()">🎵</div>
+
+    <div class="hearts-bg" id="heartsBg"></div>
+
+    <div class="glass-container">
+        
+        <div id="startScreen">
+            <h1 class="main-title">يا إيمي يا قمر.. ❤️</h1>
+            <p class="intro-text">
+                أحمد عامل لك الموقع ده مخصوص، بس مش هتشوفي المفاجأة إلا لما نلعب "تحدي الحب" ده الأول.. 
+                <br>جاهزة؟ 😉
+            </p>
+            <button class="btn-main" onclick="startQuiz()">يلا بينا يا أبو حميد! 🔥</button>
+        </div>
+
+        <div id="quizScreen" class="hidden">
+            <h2 id="qText" class="question-text">السؤال</h2>
+            <div class="options-grid" id="qOptions"></div>
+        </div>
+
+        <div id="finalScreen" class="hidden">
+            <h1 class="title-final">ألف مبروك يا إيمي! 🥳</h1>
+            <div class="big-heart">💖</div>
+            <p class="final-message">
+                النتيجة طلعت إن أحمد واقع في دباديبك.. <br>
+                وبيقولك: "انتي أحلى حاجة في حياتي يا إيمي" 🥰
+            </p>
+            <button class="btn-main" onclick="location.reload()">نعيد اللحظة دي؟ 😍</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
